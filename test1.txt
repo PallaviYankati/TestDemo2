@@ -1,1 +1,4 @@
 Hi Hello welcome to session
+
+int a = 10;
+int b = 20;
